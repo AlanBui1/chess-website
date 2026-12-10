@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}Windsor Chess Enrichment Program</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="theme-color" content="#c23636">
+  {% if page.section == 'portal' and site.wcep_portal.enabled != true %}<meta name="robots" content="noindex">{% endif %}
+  <link rel="icon" href="{{ '/assets/favicons/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/wcep/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark">
+        <img src="{{ '/assets/favicons/android-chrome-192x192.png' | relative_url }}" width="42" height="42" alt="">
+      </span>
+      <span>Windsor Chess<small>ENRICHMENT PROGRAM</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.section == 'coaches' %} aria-current="page"{% endif %}>Coaches</a>
+      <a href="{{ '/resources' | relative_url }}"{% if page.section == 'resources' %} aria-current="page"{% endif %}>Resources</a>
+      <a class="btn btn-small" href="{{ '/' | relative_url }}#registration">Register</a>
+      {% if site.wcep_portal.enabled == true %}
+        <a href="{{ '/portal/' | relative_url }}"{% if page.section == 'portal' %} aria-current="page"{% endif %}>Member portal</a>
+      {% endif %}
+    </nav>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">{{ content }}</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>Windsor Chess Enrichment Program</strong><p>Small-group chess classes for youth in Windsor, Ontario.</p></div>
+    <nav aria-label="Footer navigation">
+      <a href="mailto:windsorchessep@gmail.com">Contact WCEP</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

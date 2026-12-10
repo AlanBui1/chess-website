@@ -1,2 +1,61 @@
 ---
+layout: wcep
+permalink: /
+section: home
+description: Learn chess in Windsor through small-group classes, guided games, and coaching for young players.
 ---
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Youth chess classes in Windsor, Ontario</p>
+      <h1>Make your<br> next move.</h1>
+      <p class="hero-intro">Learn chess in small groups, play with friends, and build the confidence to find your own moves.</p>
+      <div class="actions">
+        <a class="btn btn-on-red" href="#registration">Register for winter <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-outline-light" href="{{ '/about/' | relative_url }}">Meet the coaches</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <div class="hero-frame"><img src="{{ '/assets/wcep/team.jpg' | relative_url }}" width="1024" height="768" fetchpriority="high" alt="Young chess players and coaches celebrating with their trophies"></div>
+      <figcaption><span class="photo-marker" aria-hidden="true">♘</span> Windsor&rsquo;s youth chess community</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="classes" class="wrap classes">
+  <div class="section-heading">
+    <div><p class="eyebrow">Saturday chess classes</p><h2>Find your place<br> at the board.</h2></div>
+    <p>We use the Step Method, with lessons and training games in small groups so students can learn alongside players at a similar level.</p>
+  </div>
+  <div class="class-grid">
+    <article class="card"><span class="piece" aria-hidden="true">♙</span><h3>Beginner</h3><p>Learn how the pieces move, how checkmate works, and what to look for before making a move.</p></article>
+    <article class="card"><span class="piece" aria-hidden="true">♘</span><h3>Intermediate</h3><p>Spot forks and pins, strengthen your calculation, and practise turning good positions into wins.</p></article>
+    <article class="card"><span class="piece" aria-hidden="true">♜</span><h3>Advanced</h3><p>Work through more challenging positions, sharpen your endgames, and prepare for competitive play.</p></article>
+  </div>
+  <section class="session" id="registration" aria-labelledby="registration-title">
+    <div>
+      <p class="eyebrow">Winter 2027</p>
+      <h3 id="registration-title">Class registration</h3>
+      <p>January 9 to June 26, 2027 at First Lutheran Christian Academy. Saturday sessions are 2:00–3:30 p.m. and 4:00–5:30 p.m. ET.</p>
+      {% if site.registration_form_url and site.registration_form_url != empty %}
+        <p>Early-bird registration is $360 through January 2. Standard registration is $400.</p>
+      {% else %}
+        <p>The winter registration form is coming soon.</p>
+      {% endif %}
+    </div>
+    <div class="actions">
+      {% if site.registration_form_url and site.registration_form_url != empty %}
+        <a class="btn" href="{{ site.registration_form_url | escape }}">Open registration form <span aria-hidden="true">↗</span></a>
+      {% endif %}
+      <a class="btn btn-secondary" href="mailto:windsorchessep@gmail.com?subject=WCEP%20winter%20trial%20class">Ask about a trial <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+</section>
+
+<section class="home-links">
+  <div class="wrap">
+    <div class="section-heading"><div><p class="eyebrow">Beyond the classroom</p><h2>Keep playing.</h2></div></div>
+    <article class="card"><h3>Practice resources</h3><p>Try a puzzle or review how the pieces move.</p><a class="text-link" href="{{ '/resources' | relative_url }}">Browse chess resources <span aria-hidden="true">→</span></a></article>
+  </div>
+</section>

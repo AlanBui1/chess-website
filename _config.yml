@@ -112,3 +112,16 @@ defaults:
 # tag_archive:
 #   type: liquid
 #   path: /tags/
+
+# Public responder link for Winter 2027.
+registration_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSdfjDcmxvBq6-mhb1NQJeojKo-1hqH-KUJmQz1xaJDQc8WWmA/viewform?usp=dialog"
+
+# Enable the public portal after student testing.
+wcep_portal:
+  enabled: false
+  project_url: "https://gilhwwzwdfdqiakragat.supabase.co"
+  publishable_key: "sb_publishable_7CGh7bcg5ajFxrWnBUnSYg_DsKAxUO_"
+
+exclude:
+  - supabase
+  - PORTAL_SETUP.md

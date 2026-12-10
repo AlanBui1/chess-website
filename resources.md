@@ -1,50 +1,18 @@
 ---
-layout: splash
+layout: wcep
 permalink: /resources
-hidden: true
-  
-feature_row:
-
-  - image_path: /assets/images/chesspursuit.png
-    alt: "Chess Pursuit"
-    title: "Chess Pursuit"
-    excerpt: "A (very) hard mode of Chess Pursuit by Saturnyn is here! See if you have what it takes to win!"
-    url: "/game"
-    btn_class: "btn--primary"
-    btn_label: "Play Now!"
-
-  - image_path: /assets/images/PuzzleTrainer.png
-    alt: "Puzzle Trainer"
-    title: "Puzzle Trainer"
-    excerpt: "Join the leaderboard and solve as many puzzles as you can within 2 minutes!"
-    url: "https://puzzle-game-steel.vercel.app/"
-    btn_class: "btn--primary"
-    btn_label: "Play Now!"
-
-  - image_path: /assets/images/CoordsTrainer.png
-    alt: "Coordinates Trainer"
-    title: "Coordinates Trainer"
-    excerpt: "Test how well you really know the chessboard!"
-    url: "https://chess-coordinate-game.vercel.app/"
-    btn_class: "btn--primary"
-    btn_label: "Play Now!"
-
-  - image_path: /assets/images/typical-tactical-tricks-logo.png
-    alt: "Typical Tactical Tricks: 500 Ways To Win!"
-    title: "Typical Tactical Tricks: 500 Ways To Win!"
-    excerpt: "Typical Tactical Tricks: 500 Ways To Win! is a great learning resource created by teachers at the Windsor Chess Enrichment Program!"
-    url: "https://www.chessable.com/typical-tactical-tricks-500-ways-to-win/course/77784/"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"
-
-  - image_path: /assets/images/ChessGuide.png
-    alt: "Guide to Moving Chess Pieces"
-    title: "Guide to Moving Chess Pieces"
-    excerpt: "New to chess? Read our Guide to Moving Chess Pieces!"
-    url: "/Guide.pdf"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"
-
+title: Chess resources
+section: resources
 ---
 
-{% include feature_row %}
+<section class="subhero">
+  <div class="wrap"><p class="eyebrow"><span class="dot"></span> Learn and play</p><h1>Chess resources.</h1><p>Play a quick game, practise tactics, or review the fundamentals between classes.</p></div>
+</section>
+<section class="wrap resources" aria-label="Chess practice tools">
+  <div class="class-grid">
+    <article class="card"><span class="piece" aria-hidden="true">♘</span><h3>Puzzle Trainer</h3><p>Solve as many tactics as you can in two minutes.</p><a class="text-link" href="https://puzzle-game-steel.vercel.app/">Play Puzzle Trainer →</a></article>
+    <article class="card"><span class="piece" aria-hidden="true">♜</span><h3>Chess Pursuit</h3><p>Take on WCEP&rsquo;s hard version of the Chess Pursuit minigame.</p><a class="text-link" href="{{ '/game' | relative_url }}">Play Chess Pursuit →</a></article>
+    <article class="card"><h3>Typical Tactical Tricks</h3><p>Learn common tactical patterns with the Chessable course by Adam Gaisinsky and Alan Bui.</p><a class="text-link" href="https://www.chessable.com/typical-tactical-tricks-500-ways-to-win/course/77784/">View the Chessable course →</a></article>
+    <article class="card"><h3>Guide to Moving Chess Pieces</h3><p>Start with the rules and learn how each piece moves.</p><a class="text-link" href="{{ '/Guide.pdf' | relative_url }}">Open the chess guide (PDF) →</a></article>
+  </div>
+</section>

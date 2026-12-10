@@ -1,0 +1,28 @@
+---
+layout: wcep
+permalink: /portal/
+title: Member portal
+section: portal
+description: WCEP tactics practice, class homework, and assessment feedback.
+---
+
+{% if site.wcep_portal.enabled == true %}
+<div class="wrap portal" id="wcep-portal"
+  data-pieces="{{ '/homework/img/chesspieces/wikipedia/' | relative_url }}"
+  data-project-url="{{ site.wcep_portal.project_url | escape }}"
+  data-publishable-key="{{ site.wcep_portal.publishable_key | escape }}">
+  <div id="portal-content">
+    <p class="eyebrow">WCEP member portal</p><h1 tabindex="-1">Member portal</h1>
+    <p>Loading the portal…</p>
+    <noscript><p>Enable JavaScript to use the member portal. <a href="{{ '/homework/' | relative_url }}">Open the existing homework collection</a>.</p></noscript>
+  </div>
+  <p id="portal-status" class="feedback" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="{{ '/assets/wcep/portal.js' | relative_url }}"></script>
+{% else %}
+<section class="wrap portal">
+  <h1>Member portal</h1>
+  <p>Member sign-in will open after testing.</p>
+  <a class="btn" href="{{ '/' | relative_url }}#registration">Winter registration</a>
+</section>
+{% endif %}

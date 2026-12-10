@@ -1,13 +1,7 @@
 main:
+  - title: "Home"
+    url: /
+  - title: "Coaches"
+    url: /about/
   - title: "Resources"
     url: /resources
-  - title: "Homework"
-    url: /homework/
-  - title: "Posts"
-    url: /posts/
-  # - title: "Categories"
-  #   url: /categories/
-  # - title: "Tags"
-  #   url: /tags/
-  - title: "About"
-    url: /about/
